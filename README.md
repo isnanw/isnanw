@@ -30,14 +30,14 @@
 
 ---
 
-### 🌐 Featured Spotlight: Portofolio 3D Interaktif
+### 🌐 Featured Spotlight: Portofolio  Interaktif
 
 <div align="center">
 
-[![Portofolio 3D Interaktif Isnan Wahyudi](https://isnanw.vercel.app/og-image.png)](https://isnanw.vercel.app/)
+[![Portofolio  Interaktif Isnan Wahyudi](https://isnanw.vercel.app/og-image.png)](https://isnanw.vercel.app/)
 
 **[🔗 Kunjungi Live: isnanw.vercel.app](https://isnanw.vercel.app/)**  
-*Website portofolio interaktif berbasis 3D Avatar (Three.js & React Three Fiber) yang responsif, modern, dan dilengkapi audio feedback serta multi-bahasa (ID / EN).*
+*Website portofolio interaktif berbasis  Avatar (Three.js & React Three Fiber) yang responsif, modern, dan dilengkapi audio feedback serta multi-bahasa (ID / EN).*
 
 ```bash
 ⚡ Tech Stack: Next.js 15 (App Router) • React • Three.js • R3F • Tailwind CSS • TypeScript
@@ -105,8 +105,8 @@ Menerima proyek freelance, kontrak kerja sama bisnis, dan bantuan akademis pemro
 
 ### 🚀 Studi Kasus & Proyek Pilihan
 
-- **[Portofolio 3D Interaktif](https://isnanw.vercel.app/)** *(Next.js 15, Three.js, React Three Fiber, Tailwind CSS)*  
-  Platform portofolio web interaktif dengan render avatar 3D, audio soundscapes, optimasi SEO Google, dan integrasi pwa.
+- **[Portofolio  Interaktif](https://isnanw.vercel.app/)** *(Next.js 15, Three.js, React Three Fiber, Tailwind CSS)*  
+  Platform portofolio web interaktif dengan render avatar , audio soundscapes, optimasi SEO Google, dan integrasi pwa.
 - **[Recehku — Smart Budget & AI Financial Tracker](https://recehku.id/)** *(Python, React, TypeScript, Tailwind)*  
   Aplikasi manajemen keuangan berbasis AI untuk analisis pengeluaran harian dan perencanaan anggaran cerdas.
 - **[Portal & CMS Resmi KB PII Papua](https://kbpiipapua.or.id/)** *(Laravel, MySQL, Tailwind CSS)*  
